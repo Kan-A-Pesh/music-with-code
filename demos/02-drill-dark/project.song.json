@@ -1,0 +1,8867 @@
+{
+  "name": "Shadow Protocol",
+  "tempo": 142,
+  "key": "C#",
+  "scale": "phrygian",
+  "time_sig": [
+    4,
+    4
+  ],
+  "tracks": [
+    {
+      "name": "bass",
+      "instrument": {
+        "type": "808",
+        "glide": 7,
+        "glide_time": 0.08,
+        "decay": 1.1,
+        "drive": 2.2,
+        "amp": 0.95,
+        "click": 0.2,
+        "tail": 0.4
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 0,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 4,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 8,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 12,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 16,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 20,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 24,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 28,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 32,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 32,
+          "start": 33.5,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 35,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 36.5,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 38,
+          "dur": 2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 40,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 44,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 48,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 52,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 56,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 60,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 64,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 68,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 72,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 32,
+          "start": 73.5,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 75,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 76.5,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 78,
+          "dur": 2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 80,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 84,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 88,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 92,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 96,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 100,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 104,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 108,
+          "dur": 3.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 112,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 32,
+          "start": 113.5,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 115,
+          "dur": 1.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 116.5,
+          "dur": 1.5,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 118,
+          "dur": 2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 120,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 124,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 128,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 132,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 136,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 140,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 144,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 148,
+          "dur": 3.5,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 152,
+          "dur": 1.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 32,
+          "start": 153.5,
+          "dur": 1.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 155,
+          "dur": 1.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 156.5,
+          "dur": 1.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 158,
+          "dur": 2,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 160,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 164,
+          "dur": 3.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 168,
+          "dur": 3.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 172,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 176,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 180,
+          "dur": 3.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 184,
+          "dur": 3.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 188,
+          "dur": 3.5,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 192,
+          "dur": 1.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 32,
+          "start": 193.5,
+          "dur": 1.5,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 195,
+          "dur": 1.5,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 196.5,
+          "dur": 1.5,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 198,
+          "dur": 2,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 200,
+          "dur": 3.5,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 33,
+          "start": 204,
+          "dur": 3.5,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 35,
+          "start": 208,
+          "dur": 3.5,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 25,
+          "start": 212,
+          "dur": 2,
+          "vel": 0.55
+        }
+      ],
+      "fx": [
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 30,
+            "lowshelf_db": 3,
+            "lowshelf_hz": 80
+          }
+        },
+        {
+          "type": "saturate",
+          "params": {
+            "drive": 1.5,
+            "mix": 0.4
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.9,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "bells",
+      "instrument": {
+        "type": "fm",
+        "ratio": 3.5,
+        "index": 4.5,
+        "index_decay": 3,
+        "a": 0.005,
+        "d": 0.5,
+        "s": 0.3,
+        "r": 1,
+        "amp": 0.8
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 0,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 0.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 1,
+          "dur": 0.9,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 2,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 2.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 3,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 4,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 4.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 5.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 6,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 7,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 8,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 8.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 9,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 10,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 10.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 11,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 12,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 12.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 13,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 13.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 14,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 15,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 16,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 16.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 17,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 18,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 18.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 19,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 20,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 20.5,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 21,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 21.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 22,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 22.5,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 23.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 24,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 24.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 25,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 26,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 26.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 27,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 28,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 28.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 29,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 29.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 30,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 31,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 32,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 32.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 33,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 34,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 34.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 35,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 36,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 36.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 37,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 37.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 38,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 39,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 40,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 40.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 41,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 42,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 42.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 43,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 44,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 44.5,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 45,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 45.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 46,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 46.5,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 47.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 48,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 48.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 49,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 50,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 50.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 51,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 52,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 52.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 53,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 53.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 54,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 55,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 56,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 56.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 57,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 58,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 58.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 59,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 60,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 60.5,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 61,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 61.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 62,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 62.5,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 63.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 64,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 64.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 65,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 66,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 66.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 67,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 68,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 68.5,
+          "dur": 0.45,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 69,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 69.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 70,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 70.5,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 71.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 72,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 72.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 73,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 74,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 74.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 75,
+          "dur": 0.9,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 76,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 76.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 77,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 77.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 78,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 79,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 80,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 80.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 81,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 82,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 82.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 83,
+          "dur": 0.9,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 84,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 84.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 85,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 85.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 86,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 87,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 88,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 88.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 89,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 90,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 90.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 91,
+          "dur": 0.9,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 92,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 92.5,
+          "dur": 0.45,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 93,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 93.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 94,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 94.5,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 95.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 96,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 96.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 97,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 98,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 98.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 99,
+          "dur": 0.9,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 100,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 100.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 101,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 101.5,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 102.5,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 103.5,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 104,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 105,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 106,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 107,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 108,
+          "dur": 0.9,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 109,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 110,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 111,
+          "dur": 0.9,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 112,
+          "dur": 1.5,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 113.5,
+          "dur": 1.5,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 115,
+          "dur": 1.5,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 116.5,
+          "dur": 1.5,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 118,
+          "dur": 2,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 120,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 120.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 121,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 122,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 122.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 123,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 124,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 124.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 125,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 125.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 126,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 127,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 128,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 128.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 129,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 130,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 130.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 131,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 132,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 132.5,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 133,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 133.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 134,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 134.5,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 135.5,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 136,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 136.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 137,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 138,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 138.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 139,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 140,
+          "dur": 0.45,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 140.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 141,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 141.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 142,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 143,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 144,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 144.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 145,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 146,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 146.5,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 147,
+          "dur": 0.9,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 148,
+          "dur": 0.45,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 148.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 149,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 149.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 150,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 151,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 152,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 153,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 154,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 155,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 156,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 157,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 158,
+          "dur": 0.9,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 159,
+          "dur": 1.5,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 160.5,
+          "dur": 1.5,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 162,
+          "dur": 1.5,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 163.5,
+          "dur": 2,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 160,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 160.5,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 161,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 162,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 162.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 163,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 164,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 164.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 165,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 165.5,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 166,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 167,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 168,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 168.5,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 169,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 170,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 170.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 171,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 172,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 90,
+          "start": 172.5,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 173,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 173.5,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 174,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 174.5,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 175.5,
+          "dur": 0.45,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 176,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 176.5,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 177,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 178,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 178.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 179,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 180,
+          "dur": 0.45,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 180.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 181,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 181.5,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 182,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 183,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 184,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 184.5,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 185,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 186,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 186.5,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 187,
+          "dur": 0.9,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 188,
+          "dur": 0.45,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 188.5,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 189,
+          "dur": 0.45,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 189.5,
+          "dur": 0.45,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 190,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 191,
+          "dur": 0.9,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 192,
+          "dur": 0.9,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 193,
+          "dur": 0.9,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 194,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 195,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 196,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 197,
+          "dur": 0.9,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 198,
+          "dur": 0.9,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 199,
+          "dur": 1.5,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 200.5,
+          "dur": 1.5,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 202,
+          "dur": 1.5,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 203.5,
+          "dur": 2,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 200,
+          "dur": 0.9,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 201,
+          "dur": 0.9,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 202,
+          "dur": 0.9,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 203,
+          "dur": 0.9,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 204,
+          "dur": 0.9,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 205,
+          "dur": 0.9,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 206,
+          "dur": 0.9,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 207,
+          "dur": 1.5,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 208.5,
+          "dur": 1.5,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 210,
+          "dur": 1.5,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 211.5,
+          "dur": 2.5,
+          "vel": 0.15
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 2,
+            "mix": 0.3,
+            "damp": 5000,
+            "pre_delay": 0.03
+          }
+        },
+        {
+          "type": "delay",
+          "params": {
+            "time_beats": 0.5,
+            "feedback": 0.25,
+            "mix": 0.2,
+            "pingpong": true
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.7,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "drums",
+      "instrument": {
+        "type": "drumkit_samples",
+        "amp": 1,
+        "map": {
+          "35": "drums/kick_808_02.wav",
+          "36": "drums/kick_808_01.wav",
+          "37": "drums/rimshot_808_01.wav",
+          "38": "drums/snare_808_01.wav",
+          "39": "drums/clap_808_01.wav",
+          "40": "drums/snare_808_02.wav",
+          "41": "drums/tom_low_808_01.wav",
+          "42": "drums/hat_closed_808_01.wav",
+          "45": "drums/tom_mid_808_01.wav",
+          "46": "drums/hat_open_808_01.wav",
+          "48": "drums/tom_high_808_01.wav"
+        }
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 0,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 0,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 0.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 0.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 1,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 1,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 1.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 1.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 2,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 2,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 2.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 2.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 3,
+          "dur": 0.2,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 3,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 3.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 3.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 4,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 4,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 4.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 4.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 5,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 5,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 5.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 5.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 6,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 6,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 6.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 6.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 7,
+          "dur": 0.2,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 7,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 7.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 7.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 8,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 8,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 8.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 8.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 9,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 9,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 9.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 9.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 10,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 10,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 10.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 10.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 11,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 11,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 11.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 11.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 12,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 12,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 12.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 12.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 13,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 13,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 13.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 13.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 14,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 14,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 14.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 14.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 15,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 15,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 15.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 15.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 16,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 16,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 16.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 16.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 17,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 17,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 17.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 17.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 18,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 18,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 18.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 18.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 19,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 19,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 19.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 19.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 20,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 20,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 20.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 20.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 21,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 21,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 21.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 21.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 22,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 22,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 22.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 22.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 23,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 23,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 23.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 23.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 24,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 24,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 24.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 24.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 25,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 25,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 25.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 25.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 26,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 26,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 26.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 26.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 27,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 27,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 27.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 27.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 28,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 28,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 28.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 28.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 29,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 29,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 29.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 29.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 30,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 30,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 30.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 30.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 31,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 31,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 31.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 31.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 32,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 32,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 32.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 32.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 32.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 33,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 33,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 33.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 33.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 33.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 34,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 34,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 34.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 34.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 34.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 35,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 35,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 35.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 35.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 35.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 36,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 36,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 36.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 36.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 36.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 37,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 37,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 37.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 37.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 37.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 38,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 38,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 38.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 38.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 38.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 39,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 39,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 39.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 39.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 39.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 40,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 40,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 40.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 40.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 41,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 41,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 41.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 41.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 42,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 42,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 42.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 42.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 43,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 43,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 43.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 43.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 44,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 44,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 44.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 44.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 45,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 45,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 45.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 45.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 46,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 46,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 46.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 46.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 47,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 47,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 47.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 47.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 48,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 48,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 48.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 48.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 49,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 49,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 49.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 49.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 50,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 50,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 50.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 50.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 51,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 51,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 51.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 51.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 52,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 52,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 52.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 52.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 53,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 53,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 53.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 53.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 54,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 54,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 54.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 54.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 55,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 55,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 55.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 55.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 56,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 56,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 56.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 56.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 57,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 57,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 57.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 57.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 58,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 58,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 58.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 58.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 59,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 59,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 59.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 59.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 60,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 60,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 60.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 60.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 61,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 61,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 61.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 61.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 62,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 62,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 62.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 62.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 63,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 63,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 63.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 63.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 64,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 64,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 64.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 64.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 65,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 65,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 65.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 65.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 66,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 66,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 66.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 66.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 67,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 67,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 67.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 67.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 68,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 68,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 68.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 68.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 69,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 69,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 69.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 69.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 70,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 70,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 70.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 70.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 71,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 71,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 71.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 71.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 72,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 72,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 72.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 72.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 72.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 73,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 73,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 73.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 73.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 73.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 74,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 74,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 74.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 74.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 74.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 75,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 75,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 75.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 75.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 75.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 76,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 76,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 76.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 76.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 76.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 77,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 77,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 77.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 77.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 77.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 78,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 78,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 78.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 78.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 78.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 79,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 79,
+          "dur": 0.1,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 79.25,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 79.5,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 79.75,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 80,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 80,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 80.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 80.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 81,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 81,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 81.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 81.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 82,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 82,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 82.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 82.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 83,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 83,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 83.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 83.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 84,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 84,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 84.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 84.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 85,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 85,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 85.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 85.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 86,
+          "dur": 0.3,
+          "vel": 0.95
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 86,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 86.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 86.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 39,
+          "start": 87,
+          "dur": 0.2,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 87,
+          "dur": 0.1,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 87.33,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 87.67,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 88,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 88,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 88.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 88.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 89,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 89,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 89.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 89.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 90,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 90,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 90.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 90.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 91,
+          "dur": 0.2,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 91,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 91.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 91.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 92,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 92,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 92.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 92.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 93,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 93,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 93.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 93.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 94,
+          "dur": 0.3,
+          "vel": 0.9
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 94,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 94.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 94.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 95,
+          "dur": 0.2,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 95,
+          "dur": 0.1,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 95.33,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 95.67,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 96,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 96,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 96.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 96.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 97,
+          "dur": 0.3,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 97,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 97.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 97.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 98,
+          "dur": 0.3,
+          "vel": 0.85
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 98,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 98.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 98.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 99,
+          "dur": 0.2,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 99,
+          "dur": 0.1,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 99.33,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 99.67,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 100,
+          "dur": 0.3,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 100,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 100.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 100.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 101,
+          "dur": 0.3,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 101,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 101.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 101.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 102,
+          "dur": 0.3,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 102,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 102.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 102.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 103,
+          "dur": 0.2,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 103,
+          "dur": 0.1,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 103.33,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 103.67,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 104,
+          "dur": 0.3,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 104,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 104.33,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 104.67,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 105,
+          "dur": 0.3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 105,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 105.33,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 105.67,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 106,
+          "dur": 0.3,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 106,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 106.33,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 106.67,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 107,
+          "dur": 0.2,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 107,
+          "dur": 0.1,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 107.33,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 107.67,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 108,
+          "dur": 0.3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 108,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 108.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 108.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 109,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 109,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 109.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 109.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 110,
+          "dur": 0.3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 110,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 110.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 110.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 111,
+          "dur": 0.2,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 111,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 111.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 111.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 112,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 112,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 112.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 112.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 113,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 113,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 113.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 113.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 114,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 114,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 114.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 114.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 115,
+          "dur": 0.2,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 115,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 115.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 115.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 116,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 116,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 116.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 116.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 117,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 117,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 117.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 117.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 118,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 118,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 118.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 118.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 119,
+          "dur": 0.2,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 119,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 119.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 119.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 120,
+          "dur": 0.3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 120,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 120.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 120.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 121,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 121,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 121.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 121.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 122,
+          "dur": 0.3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 122,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 122.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 122.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 123,
+          "dur": 0.2,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 123,
+          "dur": 0.1,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 123.33,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 123.67,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 124,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 124,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 124.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 124.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 125,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 125,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 125.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 125.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 126,
+          "dur": 0.3,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 126,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 126.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 126.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 127,
+          "dur": 0.2,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 127,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 127.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 127.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 128,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 128,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 128.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 128.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 129,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 129,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 129.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 129.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 130,
+          "dur": 0.3,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 130,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 130.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 130.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 131,
+          "dur": 0.2,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 131,
+          "dur": 0.1,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 131.33,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 131.67,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 132,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 132,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 132.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 132.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 133,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 133,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 133.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 133.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 134,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 134,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 134.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 134.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 135,
+          "dur": 0.2,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 135,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 135.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 135.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 136,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 136,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 136.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 136.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 137,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 137,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 137.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 137.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 138,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 138,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 138.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 138.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 139,
+          "dur": 0.2,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 139,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 139.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 139.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 140,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 140,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 140.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 141,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 141,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 141.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 142,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 142,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 142.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 143,
+          "dur": 0.2,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 143,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 143.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 144,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 144,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 145,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 145,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 146,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 146,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 147,
+          "dur": 0.2,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 147,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 148,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 149,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 150,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 151,
+          "dur": 0.2,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 152,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 153,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 154,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 155,
+          "dur": 0.2,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 156,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 157,
+          "dur": 0.3,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 158,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 159,
+          "dur": 0.2,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 160,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 160,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 160.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 160.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 161,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 161,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 161.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 161.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 162,
+          "dur": 0.3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 162,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 162.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 162.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 163,
+          "dur": 0.2,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 163,
+          "dur": 0.1,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 163.33,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 163.67,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 164,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 164,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 164.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 164.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 165,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 165,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 165.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 165.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 166,
+          "dur": 0.3,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 166,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 166.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 166.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 167,
+          "dur": 0.2,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 167,
+          "dur": 0.1,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 167.33,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 167.67,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 168,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 168,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 168.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 169,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 169,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 169.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 170,
+          "dur": 0.3,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 170,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 170.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 171,
+          "dur": 0.2,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 171,
+          "dur": 0.1,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 171.33,
+          "dur": 0.1,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 172,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 172,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 173,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 173,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 174,
+          "dur": 0.3,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 174,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 175,
+          "dur": 0.2,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 42,
+          "start": 175,
+          "dur": 0.1,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 176,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 177,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 178,
+          "dur": 0.3,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 179,
+          "dur": 0.2,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 180,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 181,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 182,
+          "dur": 0.3,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 183,
+          "dur": 0.2,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 184,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 185,
+          "dur": 0.3,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 186,
+          "dur": 0.3,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 187,
+          "dur": 0.2,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 200,
+          "dur": 0.3,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 202,
+          "dur": 0.3,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 203,
+          "dur": 0.2,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 204,
+          "dur": 0.3,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 206,
+          "dur": 0.3,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 207,
+          "dur": 0.2,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 208,
+          "dur": 0.3,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 36,
+          "start": 210,
+          "dur": 0.3,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 38,
+          "start": 211,
+          "dur": 0.2,
+          "vel": 0.05
+        }
+      ],
+      "fx": [
+        {
+          "type": "compressor",
+          "params": {
+            "threshold_db": -16,
+            "ratio": 4,
+            "attack": 0.003,
+            "release": 0.06,
+            "makeup_db": 3
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 40,
+            "lowpass": 12000,
+            "highshelf_db": 2,
+            "highshelf_hz": 8000
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.85,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "pad",
+      "instrument": {
+        "type": "synth",
+        "wave": "saw",
+        "cutoff": 800,
+        "q": 0.6,
+        "voices": 5,
+        "detune": 24,
+        "a": 1.5,
+        "d": 1.8,
+        "s": 0.8,
+        "r": 3,
+        "amp": 0.7
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 63,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 66,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 63,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 66,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 120,
+          "dur": 8,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 120,
+          "dur": 8,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 120,
+          "dur": 8,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 120,
+          "dur": 8,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 128,
+          "dur": 8,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 128,
+          "dur": 8,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 128,
+          "dur": 8,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 128,
+          "dur": 8,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 136,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 136,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 136,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 136,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 144,
+          "dur": 8,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 144,
+          "dur": 8,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 144,
+          "dur": 8,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 144,
+          "dur": 8,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 176,
+          "dur": 16,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 176,
+          "dur": 16,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 176,
+          "dur": 16,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 176,
+          "dur": 16,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 56,
+          "start": 192,
+          "dur": 8,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 192,
+          "dur": 8,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 192,
+          "dur": 8,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 192,
+          "dur": 8,
+          "vel": 0.1
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 3,
+            "mix": 0.35,
+            "damp": 4000
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 100,
+            "lowpass": 5000
+          }
+        }
+      ],
+      "automation": [
+        {
+          "target": "cutoff",
+          "points": [
+            [
+              0,
+              400
+            ],
+            [
+              32,
+              800
+            ],
+            [
+              64,
+              2000
+            ],
+            [
+              96,
+              800
+            ],
+            [
+              112,
+              400
+            ]
+          ]
+        }
+      ],
+      "gain": 0.5,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "cello",
+      "instrument": {
+        "type": "multisample",
+        "release": 0.3,
+        "sustain": true,
+        "amp": 1,
+        "zones": [
+          [
+            "instruments/cello_c2.wav",
+            36
+          ],
+          [
+            "instruments/cello_c3.wav",
+            48
+          ],
+          [
+            "instruments/cello_c4.wav",
+            60
+          ]
+        ]
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 0,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 4,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 8,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 12,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 16,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 20,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 24,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 28,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 32,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 36,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 40,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 44,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 48,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 52,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 56,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 60,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 64,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 68,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 72,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 76,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 80,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 84,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 88,
+          "dur": 4,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 92,
+          "dur": 4,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 96,
+          "dur": 4,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 100,
+          "dur": 4,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 104,
+          "dur": 4,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 108,
+          "dur": 4,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 112,
+          "dur": 4,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 116,
+          "dur": 4,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 120,
+          "dur": 4,
+          "vel": 0.35
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 124,
+          "dur": 4,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 128,
+          "dur": 4,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 132,
+          "dur": 4,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 136,
+          "dur": 4,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 140,
+          "dur": 4,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 144,
+          "dur": 4,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 148,
+          "dur": 4,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 152,
+          "dur": 4,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 156,
+          "dur": 4,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 160,
+          "dur": 4,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 164,
+          "dur": 4,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 168,
+          "dur": 4,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 172,
+          "dur": 4,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 61,
+          "start": 176,
+          "dur": 4,
+          "vel": 0.05
+        },
+        {
+          "kind": "note",
+          "pitch": 59,
+          "start": 180,
+          "dur": 4,
+          "vel": 0.05
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 1.5,
+            "mix": 0.25,
+            "damp": 6000
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 80,
+            "lowpass": 3000
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.55,
+      "pan": -0.3,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "glass",
+      "instrument": {
+        "type": "synth",
+        "wave": "triangle",
+        "cutoff": 3000,
+        "q": 0.5,
+        "voices": 4,
+        "detune": 12,
+        "a": 2,
+        "d": 2,
+        "s": 0.7,
+        "r": 4,
+        "amp": 0.6
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 75,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 48,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 64,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 75,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 78,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 80,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 96,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 112,
+          "dur": 8,
+          "vel": 0.3
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 120,
+          "dur": 16,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 120,
+          "dur": 16,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 120,
+          "dur": 16,
+          "vel": 0.25
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 136,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 136,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 136,
+          "dur": 16,
+          "vel": 0.2
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 152,
+          "dur": 8,
+          "vel": 0.15
+        },
+        {
+          "kind": "note",
+          "pitch": 73,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.1
+        },
+        {
+          "kind": "note",
+          "pitch": 80,
+          "start": 160,
+          "dur": 16,
+          "vel": 0.1
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 3.5,
+            "mix": 0.4,
+            "damp": 7000
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 300,
+            "lowpass": 8000
+          }
+        }
+      ],
+      "automation": [
+        {
+          "target": "cutoff",
+          "points": [
+            [
+              0,
+              1500
+            ],
+            [
+              32,
+              2500
+            ],
+            [
+              64,
+              4000
+            ],
+            [
+              96,
+              2000
+            ],
+            [
+              112,
+              1000
+            ]
+          ]
+        }
+      ],
+      "gain": 0.35,
+      "pan": 0.4,
+      "mute": false,
+      "solo": false
+    }
+  ],
+  "sections": [
+    {
+      "name": "Intro - menaçant",
+      "start": 0,
+      "length": 16
+    },
+    {
+      "name": "Développement A",
+      "start": 16,
+      "length": 16
+    },
+    {
+      "name": "Développement B - build",
+      "start": 32,
+      "length": 16
+    },
+    {
+      "name": "Pont / Breakdown",
+      "start": 48,
+      "length": 16
+    },
+    {
+      "name": "Climax",
+      "start": 64,
+      "length": 32
+    },
+    {
+      "name": "Résolution",
+      "start": 96,
+      "length": 16
+    },
+    {
+      "name": "Outro",
+      "start": 112,
+      "length": 8
+    },
+    {
+      "name": "Outro II - fade",
+      "start": 120,
+      "length": 16
+    },
+    {
+      "name": "Silence final",
+      "start": 136,
+      "length": 24
+    },
+    {
+      "name": "Intro - menaçant",
+      "start": 0,
+      "length": 16
+    },
+    {
+      "name": "Développement A",
+      "start": 16,
+      "length": 16
+    },
+    {
+      "name": "Développement B - build",
+      "start": 32,
+      "length": 16
+    },
+    {
+      "name": "Pont / Breakdown",
+      "start": 48,
+      "length": 16
+    },
+    {
+      "name": "Climax",
+      "start": 64,
+      "length": 32
+    },
+    {
+      "name": "Résolution",
+      "start": 96,
+      "length": 16
+    },
+    {
+      "name": "Outro",
+      "start": 112,
+      "length": 48
+    },
+    {
+      "name": "Fade final",
+      "start": 160,
+      "length": 40
+    }
+  ],
+  "master_fx": [
+    {
+      "type": "compressor",
+      "params": {
+        "threshold_db": -14,
+        "ratio": 2.5,
+        "attack": 0.005,
+        "release": 0.1,
+        "makeup_db": 4
+      }
+    },
+    {
+      "type": "eq",
+      "params": {
+        "highpass": 20,
+        "lowshelf_db": 2,
+        "lowshelf_hz": 60,
+        "highshelf_db": 1.5,
+        "highshelf_hz": 10000
+      }
+    },
+    {
+      "type": "saturate",
+      "params": {
+        "drive": 1.3,
+        "mix": 0.2
+      }
+    },
+    {
+      "type": "compressor",
+      "params": {
+        "threshold_db": -14,
+        "ratio": 2.5,
+        "attack": 0.005,
+        "release": 0.1,
+        "makeup_db": 4
+      }
+    },
+    {
+      "type": "eq",
+      "params": {
+        "highpass": 20,
+        "lowshelf_db": 2,
+        "lowshelf_hz": 60,
+        "highshelf_db": 1.5,
+        "highshelf_hz": 10000
+      }
+    },
+    {
+      "type": "saturate",
+      "params": {
+        "drive": 1.3,
+        "mix": 0.2
+      }
+    }
+  ]
+}

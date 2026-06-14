@@ -1,0 +1,21 @@
+# --- Secrets ---
+.env
+.env.local
+*.key
+
+# --- Environnements / dépendances (réinstallables) ---
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- Sorties de travail (volumineuses, régénérables) ---
+# Les rendus bruts de travail ne sont PAS versionnés.
+# Les démos sélectionnées (demos/) LE SONT.
+renders/
+
+# Anciens dossiers vides / artefacts de prototypage
+audio/
+data/
+.claude/

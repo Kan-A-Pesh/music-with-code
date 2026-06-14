@@ -1,0 +1,931 @@
+{
+  "name": "Cinematic Reverie",
+  "tempo": 64,
+  "key": "D",
+  "scale": "dorian",
+  "time_sig": [
+    4,
+    4
+  ],
+  "tracks": [
+    {
+      "name": "piano",
+      "instrument": {
+        "type": "multisample",
+        "release": 0.3,
+        "sustain": true,
+        "zones": [
+          [
+            "instruments/piano_c3.wav",
+            48
+          ],
+          [
+            "instruments/piano_c4.wav",
+            60
+          ],
+          [
+            "instruments/piano_c5.wav",
+            72
+          ]
+        ]
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 4,
+          "dur": 2,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 6,
+          "dur": 1.5,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 8,
+          "dur": 2,
+          "vel": 0.62
+        },
+        {
+          "kind": "note",
+          "pitch": 77,
+          "start": 10,
+          "dur": 1.5,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 79,
+          "start": 12,
+          "dur": 2,
+          "vel": 0.64
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 14,
+          "dur": 1.5,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 79,
+          "start": 16,
+          "dur": 2.5,
+          "vel": 0.66
+        },
+        {
+          "kind": "note",
+          "pitch": 77,
+          "start": 19,
+          "dur": 1,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 79,
+          "start": 20,
+          "dur": 2,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 22,
+          "dur": 1.5,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 24,
+          "dur": 3,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 28,
+          "dur": 2,
+          "vel": 0.67
+        },
+        {
+          "kind": "note",
+          "pitch": 79,
+          "start": 30,
+          "dur": 1.5,
+          "vel": 0.63
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 32,
+          "dur": 2.5,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 83,
+          "start": 35,
+          "dur": 1,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 84,
+          "start": 36,
+          "dur": 2,
+          "vel": 0.74
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 38,
+          "dur": 1.5,
+          "vel": 0.71
+        },
+        {
+          "kind": "note",
+          "pitch": 84,
+          "start": 40,
+          "dur": 2,
+          "vel": 0.76
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 42,
+          "dur": 1.5,
+          "vel": 0.73
+        },
+        {
+          "kind": "note",
+          "pitch": 88,
+          "start": 44,
+          "dur": 3,
+          "vel": 0.8
+        },
+        {
+          "kind": "note",
+          "pitch": 86,
+          "start": 48,
+          "dur": 2,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 84,
+          "start": 50,
+          "dur": 1.5,
+          "vel": 0.66
+        },
+        {
+          "kind": "note",
+          "pitch": 81,
+          "start": 52,
+          "dur": 2,
+          "vel": 0.62
+        },
+        {
+          "kind": "note",
+          "pitch": 79,
+          "start": 54,
+          "dur": 1.5,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 76,
+          "start": 56,
+          "dur": 3,
+          "vel": 0.55
+        },
+        {
+          "kind": "note",
+          "pitch": 74,
+          "start": 60,
+          "dur": 4,
+          "vel": 0.5
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 2.2,
+            "mix": 0.3,
+            "pre_delay": 0.02,
+            "damp": 6000
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 80,
+            "lowpass": 8000
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.8,
+      "pan": 0.15,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "cello",
+      "instrument": {
+        "type": "multisample",
+        "release": 0.3,
+        "sustain": true,
+        "amp": 1,
+        "zones": [
+          [
+            "instruments/cello_c2.wav",
+            36
+          ],
+          [
+            "instruments/cello_c3.wav",
+            48
+          ],
+          [
+            "instruments/cello_c4.wav",
+            60
+          ]
+        ]
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 8,
+          "dur": 7.5,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 48,
+          "start": 16,
+          "dur": 7.5,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 24,
+          "dur": 7.5,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 32,
+          "dur": 7.5,
+          "vel": 0.75
+        },
+        {
+          "kind": "note",
+          "pitch": 51,
+          "start": 40,
+          "dur": 7.5,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 48,
+          "dur": 7.5,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 56,
+          "dur": 11.5,
+          "vel": 0.58
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 2.5,
+            "mix": 0.35,
+            "pre_delay": 0.025,
+            "damp": 5000
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 60,
+            "lowshelf_db": 2,
+            "lowshelf_hz": 120
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.7,
+      "pan": -0.2,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "viola",
+      "instrument": {
+        "type": "multisample",
+        "release": 0.25,
+        "sustain": true,
+        "amp": 1,
+        "zones": [
+          [
+            "instruments/viola_c3.wav",
+            48
+          ],
+          [
+            "instruments/viola_c4.wav",
+            60
+          ]
+        ]
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 12,
+          "dur": 3.5,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 16,
+          "dur": 3.5,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 20,
+          "dur": 3.5,
+          "vel": 0.62
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 24,
+          "dur": 3.5,
+          "vel": 0.66
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 28,
+          "dur": 3.5,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 32,
+          "dur": 3.5,
+          "vel": 0.7
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 36,
+          "dur": 3.5,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 67,
+          "start": 40,
+          "dur": 3.5,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 44,
+          "dur": 3.5,
+          "vel": 0.74
+        },
+        {
+          "kind": "note",
+          "pitch": 69,
+          "start": 48,
+          "dur": 3.5,
+          "vel": 0.66
+        },
+        {
+          "kind": "note",
+          "pitch": 67,
+          "start": 52,
+          "dur": 3.5,
+          "vel": 0.62
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 56,
+          "dur": 7.5,
+          "vel": 0.56
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 2.4,
+            "mix": 0.32,
+            "pre_delay": 0.02,
+            "damp": 5500
+          }
+        },
+        {
+          "type": "chorus",
+          "params": {
+            "rate": 0.4,
+            "depth": 0.3,
+            "mix": 0.2,
+            "voices": 3,
+            "stereo": 0.6
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.65,
+      "pan": 0.25,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "pad_strings",
+      "instrument": {
+        "type": "multisample",
+        "release": 0.3,
+        "sustain": true,
+        "amp": 1,
+        "zones": [
+          [
+            "instruments/bowedstring_c4.wav",
+            60
+          ],
+          [
+            "instruments/bowedstring_c5.wav",
+            72
+          ]
+        ]
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 0,
+          "dur": 8,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 0,
+          "dur": 8,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 0,
+          "dur": 8,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 0,
+          "dur": 8,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 55,
+          "start": 8,
+          "dur": 8,
+          "vel": 0.52
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 8,
+          "dur": 8,
+          "vel": 0.52
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 8,
+          "dur": 8,
+          "vel": 0.52
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 8,
+          "dur": 8,
+          "vel": 0.52
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 16,
+          "dur": 8,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 16,
+          "dur": 8,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 16,
+          "dur": 8,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 16,
+          "dur": 8,
+          "vel": 0.58
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 24,
+          "dur": 8,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 24,
+          "dur": 8,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 24,
+          "dur": 8,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 24,
+          "dur": 8,
+          "vel": 0.65
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 32,
+          "dur": 8,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 32,
+          "dur": 8,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 32,
+          "dur": 8,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 32,
+          "dur": 8,
+          "vel": 0.72
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 40,
+          "dur": 8,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 40,
+          "dur": 8,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 40,
+          "dur": 8,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 67,
+          "start": 40,
+          "dur": 8,
+          "vel": 0.68
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 48,
+          "dur": 8,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 48,
+          "dur": 8,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 48,
+          "dur": 8,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 69,
+          "start": 48,
+          "dur": 8,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 56,
+          "dur": 12,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 56,
+          "dur": 12,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 64,
+          "start": 56,
+          "dur": 12,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 67,
+          "start": 56,
+          "dur": 12,
+          "vel": 0.45
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 3.2,
+            "mix": 0.4,
+            "pre_delay": 0.03,
+            "damp": 5500
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 150,
+            "lowpass": 7000
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.75,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "dreamy_pad",
+      "instrument": {
+        "type": "synth",
+        "wave": "saw",
+        "cutoff": 1200,
+        "q": 0.7,
+        "voices": 6,
+        "detune": 16,
+        "a": 0.8,
+        "d": 0.9,
+        "s": 0.7,
+        "r": 1.5,
+        "amp": 0.22
+      },
+      "events": [
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 57,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 0,
+          "dur": 16,
+          "vel": 0.4
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 16,
+          "dur": 16,
+          "vel": 0.5
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 60,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 62,
+          "start": 32,
+          "dur": 16,
+          "vel": 0.6
+        },
+        {
+          "kind": "note",
+          "pitch": 50,
+          "start": 48,
+          "dur": 20,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 58,
+          "start": 48,
+          "dur": 20,
+          "vel": 0.45
+        },
+        {
+          "kind": "note",
+          "pitch": 65,
+          "start": 48,
+          "dur": 20,
+          "vel": 0.45
+        }
+      ],
+      "fx": [
+        {
+          "type": "reverb",
+          "params": {
+            "decay": 3.8,
+            "mix": 0.5,
+            "pre_delay": 0.04,
+            "damp": 4500
+          }
+        },
+        {
+          "type": "chorus",
+          "params": {
+            "rate": 0.3,
+            "depth": 0.4,
+            "mix": 0.35,
+            "voices": 4,
+            "stereo": 0.8
+          }
+        },
+        {
+          "type": "eq",
+          "params": {
+            "highpass": 200,
+            "lowpass": 6000
+          }
+        }
+      ],
+      "automation": [],
+      "gain": 0.6,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "start": 0,
+      "length": 16
+    },
+    {
+      "name": "development",
+      "start": 16,
+      "length": 16
+    },
+    {
+      "name": "climax",
+      "start": 32,
+      "length": 16
+    },
+    {
+      "name": "resolution",
+      "start": 48,
+      "length": 12
+    },
+    {
+      "name": "outro",
+      "start": 60,
+      "length": 8
+    }
+  ],
+  "master_fx": [
+    {
+      "type": "eq",
+      "params": {
+        "highpass": 30,
+        "lowshelf_db": 1.5,
+        "lowshelf_hz": 80,
+        "highshelf_db": -1,
+        "highshelf_hz": 8000
+      }
+    },
+    {
+      "type": "compressor",
+      "params": {
+        "threshold_db": -22,
+        "ratio": 2.5,
+        "attack": 0.015,
+        "release": 0.15,
+        "makeup_db": 3
+      }
+    },
+    {
+      "type": "reverb",
+      "params": {
+        "decay": 2,
+        "mix": 0.12,
+        "pre_delay": 0.02,
+        "damp": 6000
+      }
+    }
+  ]
+}
